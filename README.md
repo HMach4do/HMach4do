@@ -24,8 +24,6 @@ Trabalho no RH de uma rede varejista com mais de 40 lojas no Nordeste e crio fer
 | **[RH Orienta](https://github.com/HMach4do/rh-orienta)** | Reúne em um só lugar as orientações do RH para os gestores | HTML, CSS, JavaScript, Cloudflare |
 | **[Sorteio de Prêmios](https://github.com/HMach4do/sorteio-imperio)** | Conduz sorteios ao vivo, com estoque de prêmios e relatório ([ver demonstração](https://hmach4do.github.io/sorteio-imperio/)) | HTML, CSS, JavaScript, GitHub Pages |
 
-Também publico meus [exercícios de Java](https://github.com/HMach4do/primeiroprojetojava) da faculdade.
-
 ## Conhecimentos
 
 - **Front-end:** HTML, CSS, JavaScript e layout responsivo
