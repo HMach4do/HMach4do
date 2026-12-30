@@ -43,7 +43,3 @@ Pedidos de crachá conferidos por IA, do formulário à gráfica.
 **[Sorteio de Prêmios](https://github.com/HMach4do/sorteio-imperio)**
 Sorteio ao vivo para eventos internos, com estoque de prêmios e relatório final.
 `HTML` `CSS` `JavaScript` `GitHub Pages`
-
-**[Java: exercícios da faculdade](https://github.com/HMach4do/primeiroprojetojava)**
-Lógica de programação organizada por módulo, com um jogo final.
-`Java`
