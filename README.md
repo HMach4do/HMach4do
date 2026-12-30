@@ -13,7 +13,6 @@ Trabalho no RH de uma rede varejista com mais de 40 lojas no Nordeste e crio fer
 - **Foco:** admissão digital, documentos, comunicação interna e automação de rotinas
 - **Estudo:** Java e lógica de programação, na faculdade
 - **Aprendendo:** APIs REST, SQL, testes e acessibilidade
-- **Como desenvolvo:** com apoio de IA (Claude) e com decisão humana nos pontos sensíveis
 
 ## Projetos em destaque
 
