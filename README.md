@@ -36,6 +36,10 @@ Admissão 100% digital: fichas online, documentos lidos por OCR no navegador e p
 Trilha de orientações do RH para gestores, em quatro episódios curtos e responsivos.
 `HTML` `CSS` `JavaScript` `Cloudflare`
 
+**[Automação de Crachás](https://github.com/HMach4do/automacao-crachas-rh)**
+Pedidos de crachá conferidos por IA, do formulário à gráfica.
+`Google Apps Script` `JavaScript` `Google Sheets` `Claude`
+
 **[Sorteio de Prêmios](https://github.com/HMach4do/sorteio-imperio)**
 Sorteio ao vivo para eventos internos, com estoque de prêmios e relatório final.
 `HTML` `CSS` `JavaScript` `GitHub Pages`
