@@ -20,7 +20,7 @@ Trabalho no RH de uma rede varejista com mais de 40 lojas no Nordeste e crio fer
 |---|---|---|
 | **[Portal de Admissão](https://github.com/HMach4do/portal-admissao-imperio)** | Troca fichas em papel por admissão digital, com leitura de documentos no navegador e painel do RH | JavaScript, Cloudflare Workers, D1, Tesseract.js |
 | **[Automação de Crachás](https://github.com/HMach4do/automacao-crachas-rh)** | Confere pedidos e fotos com IA e monta a compra na gráfica, com uma pessoa decidindo as dúvidas | Google Apps Script, Google Sheets, Claude, Node.js |
-| **[RH Orienta](https://github.com/HMach4do/rh-orienta)** | Reúne em um só lugar as orientações do RH para os gestores | HTML, CSS, JavaScript, Cloudflare |
+| **[RH Orienta](https://github.com/HMach4do/rh-orienta-demo)** | Reúne em um só lugar as orientações do RH para os gestores ([ver demonstração](https://hmach4do.github.io/rh-orienta-demo/)) | HTML, CSS, JavaScript, GitHub Pages |
 | **[Sorteio de Prêmios](https://github.com/HMach4do/sorteio-imperio)** | Conduz sorteios ao vivo, com estoque de prêmios e relatório ([ver demonstração](https://hmach4do.github.io/sorteio-imperio/)) | HTML, CSS, JavaScript, GitHub Pages |
 
 ## Conhecimentos
